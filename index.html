@@ -2,40 +2,55 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Wire Cap Wrench | Krivinadim</title>
+    <title>Wire Cap Wrench | KRIVINADIM</title>
 
     <meta name="description"
-          content="Discover the Krivinadim Wire Cap Wrench, a compact manual alternative to wire nut drill attachments.">
+          content="The Krivinadim Wire Cap Wrench is a compact, manual alternative to drill-powered wire connector tools.">
 
     <style>
+
+        /* GENERAL */
+
+        :root {
+            --background: #191c21;
+            --secondary: #20242a;
+            --gold: #f4ca46;
+            --white: #ffffff;
+            --text: #c5c9cf;
+            --border: #34383f;
+            --grey: #f1f4f6;
+        }
+
         * {
             box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 25px;
+            scroll-padding-top: 30px;
         }
 
         body {
-            margin: 0;
+            background: var(--background);
+            color: var(--white);
             font-family: Arial, Helvetica, sans-serif;
-            background: #ffffff;
-            color: #14212e;
             line-height: 1.6;
         }
 
         .container {
-            width: 90%;
-            max-width: 1100px;
-            margin: auto;
+            width: 88%;
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         a {
-            text-decoration: none;
             color: inherit;
+            text-decoration: none;
         }
 
         img {
@@ -44,380 +59,540 @@
             height: auto;
         }
 
+        section {
+            padding: 90px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        h2 {
+            font-size: clamp(32px, 4vw, 48px);
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            margin-bottom: 45px;
+        }
+
+        .section-label {
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
         /* HEADER */
 
         header {
-            background: #101c28;
-            color: white;
+            border-bottom: 1px solid var(--border);
         }
 
         nav {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            gap: 25px;
-            padding: 22px 0;
-            border-bottom: 1px solid #ffffff30;
+            justify-content: space-between;
+            padding: 28px 0;
+            gap: 30px;
         }
 
         .brand {
-            font-size: 24px;
+            color: var(--gold);
+            font-family: "Arial Black", Arial, sans-serif;
+            font-size: 23px;
             font-weight: 900;
-            font-style: italic;
-            letter-spacing: -1px;
+            letter-spacing: 2px;
         }
 
         .nav-links {
             display: flex;
-            gap: 25px;
             align-items: center;
+            gap: 30px;
         }
 
         .nav-links a {
-            font-size: 15px;
-            font-weight: bold;
+            color: #e0e2e5;
+            font-size: 16px;
+            font-weight: 700;
+            transition: color 0.2s ease;
         }
 
         .nav-links a:hover {
-            color: #ffca38;
+            color: var(--gold);
         }
 
-        /* PURCHASE BUTTONS */
-
-        .buy-button {
-            display: inline-block;
-            background: #ffca38;
-            color: #101c28;
-            padding: 16px 28px;
-            border-radius: 6px;
-            font-size: 17px;
-            font-weight: bold;
-            text-align: center;
-            transition: background 0.2s;
-        }
-
-        .buy-button:hover {
-            background: #ffdc70;
-        }
-
-        nav .buy-button {
-            padding: 12px 18px;
-            font-size: 15px;
-        }
-
-        /* PRODUCT INTRODUCTION */
+        /* MAIN PRODUCT */
 
         .hero {
-            background: radial-gradient(
-                ellipse at 50% 100%,
-                #203448,
-                #101c28 75%
-            );
-            color: white;
-            padding: 65px 0;
-            border-bottom: 5px solid #ffca38;
+            padding: 90px 0;
         }
 
         .hero-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
             align-items: center;
-            gap: 55px;
+            gap: 60px;
+        }
+
+        .hero-text {
+            min-width: 0;
+        }
+
+        .hero-label {
+            color: var(--gold);
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 5.6vw, 72px);
+            font-weight: 900;
+            line-height: 1.06;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+        }
+
+        .description {
+            color: var(--text);
+            font-size: 19px;
+            line-height: 1.6;
+            margin-bottom: 28px;
         }
 
         .product-image {
             width: 100%;
-            max-width: 480px;
-            margin: auto;
-            border-radius: 12px;
+            background: #ffffff;
+            border-radius: 18px;
+            overflow: hidden;
         }
 
-        .hero-text h1 {
-            font-size: clamp(48px, 6vw, 82px);
+        .product-image img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* PRICE */
+
+        .price {
+            font-family: "Arial Black", Arial, sans-serif;
+            font-size: 40px;
             font-weight: 900;
-            font-style: italic;
-            line-height: 1;
-            letter-spacing: -3px;
-            margin: 0 0 25px;
-        }
-
-        .hero-text h1 span {
-            color: #ffca38;
-        }
-
-        .hero-text p {
-            font-size: 20px;
-            color: #e0e7ed;
-            margin-bottom: 30px;
-        }
-
-        .hero-links {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .secondary-link {
-            color: white;
-            font-weight: bold;
-            text-decoration: underline;
-            text-underline-offset: 5px;
-        }
-
-        .secondary-link:hover {
-            color: #ffca38;
-        }
-
-        /* GENERAL SECTIONS */
-
-        section {
-            padding: 65px 0;
-        }
-
-        h2 {
-            font-size: clamp(30px, 4vw, 44px);
-            line-height: 1.2;
-            letter-spacing: -1.5px;
-            margin: 0 0 35px;
-        }
-
-        h3 {
-            font-size: 23px;
-            margin: 0 0 20px;
             line-height: 1.3;
+            margin-bottom: 10px;
+        }
+
+        .promotion {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            color: var(--gold);
+            font-size: 16px;
+            line-height: 1.6;
+            max-width: 480px;
+            margin-bottom: 28px;
+        }
+
+        .promotion strong {
+            font-weight: 900;
+        }
+
+        .star {
+            font-size: 19px;
+            flex-shrink: 0;
+        }
+
+        /* PURCHASE BUTTON */
+
+        .buy-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--gold);
+            color: #191c21;
+            font-family: "Arial Black", Arial, sans-serif;
+            font-size: 17px;
+            font-weight: 900;
+            padding: 18px 32px;
+            border-radius: 11px;
+            text-transform: uppercase;
+            transition:
+                background 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .buy-button:hover {
+            background: #ffda65;
+            transform: translateY(-2px);
+        }
+
+        .buy-button:active {
+            transform: translateY(0);
         }
 
         /* BENEFITS */
 
-        .benefit-columns {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 55px;
+        .benefits {
+            background: var(--secondary);
         }
 
-        .benefit-group {
-            border-top: 4px solid #ffca38;
-            padding-top: 20px;
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 70px;
         }
 
         .benefit {
-            position: relative;
-            padding-left: 27px;
-            margin-bottom: 22px;
-            color: #435261;
-            font-size: 17px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 25px 0;
+            border-top: 1px solid #3a3f47;
         }
 
-        .benefit::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #977000;
+        .check {
+            color: var(--gold);
+            font-size: 21px;
             font-weight: bold;
+            flex-shrink: 0;
         }
 
-        .benefit strong {
-            color: #14212e;
+        .benefit h3 {
+            color: var(--white);
+            font-size: 19px;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .benefit p {
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.6;
         }
 
         /* SPECIFICATIONS */
 
-        .specifications {
-            background: #f1f4f6;
-        }
-
-        .spec-grid {
+        .specs-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 30px;
         }
 
-        .spec-image {
-            background: #ffffff;
-            border-radius: 10px;
-            padding: 20px;
-            text-align: center;
+        .specs-image {
+            background: var(--grey);
+            border-radius: 16px;
+            padding: 24px;
+            overflow: hidden;
         }
 
-        .spec-image img {
+        .specs-image img {
             width: 100%;
-            margin: auto;
+            height: auto;
         }
 
-        .spec-image h3 {
-            font-size: 18px;
-            margin: 15px 0 0;
+        .spec-title {
+            color: var(--text);
+            font-size: 16px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 18px;
+        }
+
+        /* DEMONSTRATION VIDEO */
+
+        .demo {
+            background: var(--secondary);
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 950px;
+            margin: auto;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #000000;
+        }
+
+        .video-container video {
+            display: block;
+            width: 100%;
+            height: auto;
         }
 
         /* COMPATIBILITY */
 
         .compatibility-image {
-            width: 100%;
-            max-width: 900px;
+            max-width: 950px;
             margin: auto;
-            border-radius: 10px;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #ffffff;
+        }
+
+        .compatibility-image img {
+            width: 100%;
         }
 
         .disclaimer {
-            max-width: 850px;
+            max-width: 900px;
             margin: 25px auto 0;
-            text-align: center;
+            color: #a9afb8;
             font-size: 13px;
-            color: #596674;
+            text-align: center;
+            line-height: 1.7;
         }
 
-        /* PURCHASE SECTION */
+        /* BOTTOM PURCHASE SECTION */
 
         .purchase {
-            background: #101c28;
-            color: white;
+            background: var(--secondary);
             text-align: center;
-            border-top: 5px solid #ffca38;
         }
 
         .purchase h2 {
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
-        .purchase .buy-button {
-            padding: 18px 40px;
-            font-size: 19px;
+        .purchase .price {
+            margin-bottom: 12px;
+        }
+
+        .purchase .promotion {
+            justify-content: center;
+            margin: 0 auto 30px;
         }
 
         /* CONTACT */
 
         .contact {
-            background: #f1f4f6;
             text-align: center;
         }
 
         .contact h2 {
-            margin-bottom: 18px;
+            margin-bottom: 25px;
         }
 
-        .contact a {
-            font-size: 18px;
+        .contact-email {
+            color: var(--gold);
+            font-size: 20px;
             font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-email:hover {
             text-decoration: underline;
             text-underline-offset: 5px;
-            overflow-wrap: anywhere;
         }
 
         /* FOOTER */
 
         footer {
-            background: #101c28;
-            color: white;
-            padding: 30px 0;
-            text-align: center;
+            border-top: 1px solid var(--border);
+            padding: 35px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
         .footer-links {
             display: flex;
-            justify-content: center;
             flex-wrap: wrap;
             gap: 24px;
-            margin-bottom: 20px;
+            color: var(--text);
+            font-size: 14px;
         }
 
         .footer-links a:hover {
-            color: #ffca38;
+            color: var(--gold);
         }
 
-        footer p {
-            color: #b9c4ce;
-            font-size: 14px;
-            margin: 0;
+        .copyright {
+            color: #a9afb8;
+            font-size: 13px;
+            margin-top: 25px;
         }
 
-        /* MOBILE */
+        /* MOBILE AND TABLET */
 
         @media (max-width: 850px) {
 
+            .container {
+                width: 90%;
+            }
+
             nav {
-                flex-wrap: wrap;
+                flex-direction: column;
                 gap: 18px;
+                padding: 22px 0;
             }
 
             .nav-links {
-                order: 3;
-                width: 100%;
                 justify-content: center;
                 flex-wrap: wrap;
-                gap: 12px 20px;
-            }
-
-            .hero-content {
-                grid-template-columns: 1fr;
-                gap: 35px;
-                text-align: center;
-            }
-
-            .product-image {
-                max-width: 400px;
-            }
-
-            .hero-links {
-                justify-content: center;
-            }
-
-            .benefit-columns,
-            .spec-grid {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            section {
-                padding: 45px 0;
-            }
-
-            .hero {
-                padding: 40px 0;
-            }
-        }
-
-        @media (max-width: 480px) {
-
-            .brand {
-                font-size: 19px;
-            }
-
-            nav .buy-button {
-                padding: 11px 14px;
-                font-size: 14px;
+                gap: 12px 22px;
             }
 
             .nav-links a {
                 font-size: 14px;
             }
 
-            .hero-text h1 {
-                font-size: 52px;
+            .hero {
+                padding: 45px 0 60px;
             }
 
-            .hero-text p {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .product-image {
+                grid-row: 1;
+                max-width: 500px;
+                margin: auto;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-label {
+                font-size: 13px;
+                margin-bottom: 16px;
+            }
+
+            h1 {
+                font-size: 55px;
+                margin-bottom: 22px;
+            }
+
+            .description {
+                font-size: 17px;
+                max-width: 500px;
+                margin: 0 auto 25px;
+            }
+
+            .price {
+                font-size: 36px;
+            }
+
+            .promotion {
+                justify-content: center;
+                margin: 0 auto 25px;
+                text-align: left;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            h2 {
+                margin-bottom: 30px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+
+            .copyright {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .brand {
+                font-size: 22px;
+            }
+
+            .nav-links {
+                gap: 10px 16px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .hero {
+                padding-top: 30px;
+            }
+
+            h1 {
+                font-size: 46px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+
+            .hero-label {
+                font-size: 12px;
+                letter-spacing: 1.5px;
+            }
+
+            .promotion {
+                font-size: 15px;
+            }
+
+            .buy-button {
+                width: 100%;
+                max-width: 340px;
+                font-size: 16px;
+                padding: 17px 20px;
+            }
+
+            .benefit h3 {
                 font-size: 18px;
             }
 
-            .hero-links {
-                flex-direction: column;
-            }
-
-            .benefit {
+            .benefit p {
                 font-size: 16px;
             }
 
-            .spec-image {
-                padding: 12px;
+            .specs-image {
+                padding: 14px;
+            }
+
+            .product-image,
+            .compatibility-image,
+            .video-container,
+            .specs-image {
+                border-radius: 12px;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             html {
                 scroll-behavior: auto;
             }
+
+            .buy-button {
+                transition: none;
+            }
         }
+
     </style>
 </head>
 
@@ -428,239 +603,434 @@
     <header>
         <nav class="container">
 
-            <a href="#top" class="brand">KRIVINADIM</a>
+            <a href="#top" class="brand">
+                KRIVINADIM
+            </a>
 
             <div class="nav-links">
-                <a href="#benefits">Benefits</a>
-                <a href="#specifications">Specifications</a>
-                <a href="#compatibility">Compatibility</a>
-                <a href="#contact">Contact</a>
-            </div>
 
-            <a href="YOUR_AMAZON_LINK"
-               class="buy-button"
-               target="_blank"
-               rel="noopener noreferrer">
-                Buy on Amazon
-            </a>
+                <a href="#specifications">
+                    Specifications
+                </a>
+
+                <a href="#demo">
+                    Demo Video
+                </a>
+
+                <a href="#compatibility">
+                    Compatibility
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </div>
 
         </nav>
     </header>
 
     <main>
 
-        <!-- MAIN PRODUCT -->
+        <!-- MAIN PRODUCT SECTION -->
 
         <div class="hero">
-            <div class="container hero-content">
 
-                <img src="Revised_Main.png"
-                     alt="Krivinadim Wire Cap Wrench"
-                     class="product-image"
-                     fetchpriority="high">
+            <div class="container hero-content">
 
                 <div class="hero-text">
 
+                    <div class="hero-label">
+                        Manual Wire Connector Tool
+                    </div>
+
                     <h1>
                         WIRE CAP<br>
-                        <span>WRENCH</span>
+                        WRENCH
                     </h1>
 
-                    <p>
-                        A manual alternative to wire nut drill
-                        attachments, designed to reduce hand strain
-                        while giving you control over every turn.
+                    <p class="description">
+                        A manual alternative to drill-powered
+                        wire connector tools.
                     </p>
 
-                    <div class="hero-links">
+                    <div class="price">
+                        $19.99
+                    </div>
 
-                        <a href="YOUR_AMAZON_LINK"
-                           class="buy-button"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Buy on Amazon
-                        </a>
+                    <div class="promotion">
 
-                        <a href="#compatibility"
-                           class="secondary-link">
-                            Compatible Wire Nuts
-                        </a>
+                        <span class="star">✦</span>
+
+                        <p>
+                            <strong>Christmas Offer:</strong>
+                            Save $4 by applying the coupon on
+                            the Amazon product page.
+                            Pay just <strong>$15.99</strong>
+                            through December 25!
+                        </p>
 
                     </div>
+
+                    <a href="YOUR_AMAZON_LINK"
+                       class="buy-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        BUY ON AMAZON ↗
+
+                    </a>
+
                 </div>
+
+                <div class="product-image">
+
+                    <img src="Revised_Main.png"
+                         alt="Krivinadim Wire Cap Wrench"
+                         fetchpriority="high">
+
+                </div>
+
             </div>
+
         </div>
 
         <!-- BENEFITS -->
 
-        <section id="benefits">
+        <section class="benefits" id="benefits">
+
             <div class="container">
 
-                <h2>Why Choose the Wire Cap Wrench?</h2>
+                <div class="section-label">
+                    Advantages
+                </div>
 
-                <div class="benefit-columns">
+                <h2>Why the Wire Cap Wrench?</h2>
 
-                    <div class="benefit-group">
+                <div class="benefits-grid">
 
-                        <h3>Greater Control and Precision</h3>
+                    <div class="benefit">
 
-                        <div class="benefit">
-                            <strong>Greater control</strong> —
-                            Manually control the speed and amount
-                            of torque applied.
-                        </div>
+                        <span class="check">✓</span>
 
-                        <div class="benefit">
-                            <strong>Better tactile feedback</strong> —
-                            Feel the resistance as the connector
-                            tightens.
-                        </div>
-
-                        <div class="benefit">
-                            <strong>Help prevent overtwisting</strong> —
-                            Make small, deliberate adjustments
-                            with each rotation.
-                        </div>
-
-                        <div class="benefit">
-                            <strong>Reduced hand strain</strong> —
-                            Designed to make repetitive installations
-                            easier than twisting connectors with
-                            your fingers.
+                        <div>
+                            <h3>Greater Control</h3>
+                            <p>
+                                Manually control the speed and
+                                amount of torque applied.
+                            </p>
                         </div>
 
                     </div>
 
-                    <div class="benefit-group">
+                    <div class="benefit">
 
-                        <h3>Convenience on the Job</h3>
+                        <span class="check">✓</span>
 
-                        <div class="benefit">
-                            <strong>No batteries required</strong> —
-                            Always ready to use.
+                        <div>
+                            <h3>No Batteries Required</h3>
+                            <p>
+                                Always ready to use without
+                                charging or replacing batteries.
+                            </p>
                         </div>
 
-                        <div class="benefit">
-                            <strong>Greater convenience on ladders</strong> —
-                            No need to bring a drill up solely
-                            to install wire nuts.
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>Better Tactile Feedback</h3>
+                            <p>
+                                Feel the resistance as the
+                                connector tightens.
+                            </p>
                         </div>
 
-                        <div class="benefit">
-                            <strong>No bit changes</strong> —
-                            Keep your drill ready for other tasks.
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>Greater Convenience on Ladders</h3>
+                            <p>
+                                No need to bring a drill up
+                                solely to install wire nuts.
+                            </p>
                         </div>
 
-                        <div class="benefit">
-                            <strong>Compact and lightweight</strong> —
-                            Easy to carry and maneuver in
-                            confined spaces.
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>Help Prevent Overtwisting</h3>
+                            <p>
+                                Maintain deliberate control
+                                over each rotation.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>No Bit Changes</h3>
+                            <p>
+                                Keep your drill ready for
+                                other tasks.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>Reduced Hand Strain</h3>
+                            <p>
+                                Designed to make repetitive
+                                installations easier than
+                                twisting connectors with
+                                your fingers.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="benefit">
+
+                        <span class="check">✓</span>
+
+                        <div>
+                            <h3>Compact and Lightweight</h3>
+                            <p>
+                                Easy to carry and maneuver
+                                in confined spaces.
+                            </p>
                         </div>
 
                     </div>
 
                 </div>
+
             </div>
+
         </section>
 
         <!-- SPECIFICATIONS -->
 
-        <section id="specifications" class="specifications">
+        <section id="specifications">
+
             <div class="container">
+
+                <div class="section-label">
+                    Technical Details
+                </div>
 
                 <h2>Specifications</h2>
 
-                <div class="spec-grid">
+                <div class="specs-grid">
 
-                    <div class="spec-image">
+                    <div>
 
-                        <a href="10982432.png" target="_blank"
-                           rel="noopener">
-                            <img src="10982432.png"
-                                 alt="Wire Cap Wrench Side View Blueprint"
-                                 loading="lazy">
-                        </a>
+                        <div class="specs-image">
 
-                        <h3>Side View</h3>
+                            <a href="10982432.png"
+                               target="_blank"
+                               rel="noopener">
+
+                                <img src="10982432.png"
+                                     alt="Wire Cap Wrench Side View"
+                                     loading="lazy">
+
+                            </a>
+
+                        </div>
+
+                        <p class="spec-title">
+                            Side View
+                        </p>
 
                     </div>
 
-                    <div class="spec-image">
+                    <div>
 
-                        <a href="2948341.png" target="_blank"
-                           rel="noopener">
-                            <img src="2948341.png"
-                                 alt="Wire Cap Wrench Top View Blueprint"
-                                 loading="lazy">
-                        </a>
+                        <div class="specs-image">
 
-                        <h3>Top View</h3>
+                            <a href="2948341.png"
+                               target="_blank"
+                               rel="noopener">
+
+                                <img src="2948341.png"
+                                     alt="Wire Cap Wrench Top View"
+                                     loading="lazy">
+
+                            </a>
+
+                        </div>
+
+                        <p class="spec-title">
+                            Top View
+                        </p>
 
                     </div>
 
                 </div>
+
             </div>
+
+        </section>
+
+        <!-- DEMONSTRATION VIDEO -->
+
+        <section class="demo" id="demo">
+
+            <div class="container">
+
+                <div class="section-label">
+                    See It in Action
+                </div>
+
+                <h2>Demo Video</h2>
+
+                <div class="video-container">
+
+                    <video controls
+                           playsinline
+                           preload="metadata">
+
+                        <source src="demo.mp4"
+                                type="video/mp4">
+
+                        Your browser does not support video.
+
+                    </video>
+
+                </div>
+
+            </div>
+
         </section>
 
         <!-- COMPATIBILITY -->
 
         <section id="compatibility">
+
             <div class="container">
+
+                <div class="section-label">
+                    Connector Compatibility
+                </div>
 
                 <h2>Compatible Wire Nuts</h2>
 
-                <a href="Colorful%20Wire%20Caps%20Workshop%20Display.png"
-                   target="_blank"
-                   rel="noopener">
+                <div class="compatibility-image">
 
-                    <img src="Colorful%20Wire%20Caps%20Workshop%20Display.png"
-                         alt="Compatible Wire Nuts"
-                         class="compatibility-image"
-                         loading="lazy">
+                    <a href="Colorful%20Wire%20Caps%20Workshop%20Display.png"
+                       target="_blank"
+                       rel="noopener">
 
-                </a>
+                        <img src="Colorful%20Wire%20Caps%20Workshop%20Display.png"
+                             alt="Compatible Wire Nuts"
+                             loading="lazy">
 
-                <p class="disclaimer">
-                    This chart is non-exhaustive and may not list
-                    every compatible wire connector.
-                    <br><br>
-                    Wire connector brands shown are not affiliated
-                    with, endorsed by, or associated with Krivinadim
-                    or the Wire Cap Wrench.
-                </p>
+                    </a>
+
+                </div>
+
+                <div class="disclaimer">
+
+                    <p>
+                        This chart is non-exhaustive and may
+                        not list every compatible wire connector.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Wire connector brands shown are not
+                        affiliated with, endorsed by, or associated
+                        with Krivinadim or the Wire Cap Wrench.
+                    </p>
+
+                </div>
 
             </div>
+
         </section>
 
         <!-- PURCHASE -->
 
         <section class="purchase" id="purchase">
+
             <div class="container">
 
-                <h2>Get Your Wire Cap Wrench</h2>
+                <div class="section-label">
+                    Available on Amazon
+                </div>
+
+                <h2>Wire Cap Wrench</h2>
+
+                <div class="price">
+                    $19.99
+                </div>
+
+                <div class="promotion">
+
+                    <span class="star">✦</span>
+
+                    <p>
+                        <strong>Christmas Offer:</strong>
+                        Save $4 by applying the coupon on
+                        the Amazon product page.
+                        Pay just <strong>$15.99</strong>
+                        through December 25!
+                    </p>
+
+                </div>
 
                 <a href="YOUR_AMAZON_LINK"
                    class="buy-button"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Buy on Amazon
+
+                    BUY ON AMAZON ↗
+
                 </a>
 
             </div>
+
         </section>
 
         <!-- CONTACT -->
 
-        <section id="contact" class="contact">
+        <section class="contact" id="contact">
+
             <div class="container">
 
                 <h2>Contact Us</h2>
 
-                <a href="mailto:YOUR_EMAIL_ADDRESS">
+                <a href="mailto:YOUR_EMAIL_ADDRESS"
+                   class="contact-email">
+
                     YOUR_EMAIL_ADDRESS
+
                 </a>
 
             </div>
+
         </section>
 
     </main>
@@ -671,19 +1041,51 @@
 
         <div class="container">
 
-            <div class="footer-links">
-                <a href="#top">Home</a>
-                <a href="#benefits">Benefits</a>
-                <a href="#specifications">Specifications</a>
-                <a href="#compatibility">Compatibility</a>
-                <a href="#contact">Contact</a>
+            <div class="footer-content">
+
+                <a href="#top" class="brand">
+                    KRIVINADIM
+                </a>
+
+                <div class="footer-links">
+
+                    <a href="#top">Home</a>
+
+                    <a href="#benefits">Benefits</a>
+
+                    <a href="#specifications">Specifications</a>
+
+                    <a href="#demo">Demo Video</a>
+
+                    <a href="#compatibility">Compatibility</a>
+
+                    <a href="#contact">Contact</a>
+
+                </div>
+
             </div>
 
-            <p>© 2026 Krivinadim. All rights reserved.</p>
+            <p class="copyright">
+                © 2026 KRIVINADIM. All rights reserved.
+            </p>
 
         </div>
 
     </footer>
+
+    <!-- AUTOMATICALLY REMOVE CHRISTMAS OFFER AFTER DECEMBER 25 -->
+
+    <script>
+        const expiration = new Date("2026-12-26T00:00:00-05:00");
+
+        if (new Date() >= expiration) {
+            document.querySelectorAll(".promotion").forEach(
+                function (offer) {
+                    offer.remove();
+                }
+            );
+        }
+    </script>
 
 </body>
 </html>
