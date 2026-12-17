@@ -1,1 +1,302 @@
-d
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191d23">
+
+  <title>Product Specifications | KRIVINADIM</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #191d23;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+      padding: 38px 20px 35px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .brand {
+      color: #f2c744;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin: 0 0 10px;
+    }
+
+    .subtitle {
+      color: #bfc4cc;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 15px;
+      text-align: center;
+    }
+
+    /* SPECIFICATIONS TABLE */
+
+    .specifications {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 17px 19px;
+      border-bottom: 1px solid #444b55;
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-label {
+      color: #bfc4cc;
+      font-size: 14px;
+    }
+
+    .spec-value {
+      font-size: 14px;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    /* MEASUREMENT DIAGRAM */
+
+    .diagram-panel {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      padding: 10px;
+      margin-top: 25px;
+    }
+
+    .diagram-panel img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+    }
+
+    /* SUPPORTING MEASUREMENT PHOTOS */
+
+    .photo-panel {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      padding: 15px;
+      margin-top: 18px;
+    }
+
+    .photo-panel h3 {
+      text-align: center;
+      color: #f2c744;
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+
+    .photo-panel img {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      margin: auto;
+      border-radius: 7px;
+    }
+
+    .photo-caption {
+      color: #bfc4cc;
+      text-align: center;
+      font-size: 12px;
+      margin: 12px 0 0;
+    }
+
+    /* COMPATIBILITY BUTTON */
+
+    .compatibility-link {
+      display: block;
+      margin-top: 30px;
+      padding: 16px 20px;
+      border-radius: 10px;
+      background: #f2c744;
+      color: #191d23;
+      text-decoration: none;
+      text-align: center;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .compatibility-link:hover {
+      background: #ffda60;
+    }
+
+    /* FOOTER */
+
+    footer {
+      margin-top: 35px;
+      text-align: center;
+      color: #9299a3;
+      font-size: 12px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: #bfc4cc;
+      text-decoration: none;
+      margin-bottom: 17px;
+      font-size: 13px;
+    }
+
+    .back-link:hover {
+      color: #f2c744;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 30px 12px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .spec-row {
+        padding: 15px 12px;
+        gap: 10px;
+      }
+
+      .spec-label,
+      .spec-value {
+        font-size: 12px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- HEADER -->
+
+    <header>
+      <div class="brand">KRIVINADIM</div>
+
+      <h1>Product Specifications</h1>
+
+      <p class="subtitle">Wire Cap Wrench / Original Spinner</p>
+    </header>
+
+    <!-- SPECIFICATIONS -->
+
+    <section class="specifications"
+             aria-label="Product specifications">
+
+      <div class="spec-row">
+        <span class="spec-label">Weight</span>
+        <span class="spec-value">4.2 ounces</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label">Head Material</span>
+        <span class="spec-value">PBT Plastic</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label">Handle Material</span>
+        <span class="spec-value">PVC &amp; TPE</span>
+      </div>
+
+    </section>
+
+    <!-- DIMENSIONAL DIAGRAM -->
+
+    <h2>Product Dimensions</h2>
+      <!-- ORIGINAL HANDLE DIAMETER PHOTO -->
+
+    <section class="photo-panel">
+
+      <h3>Side View</h3>
+
+      <img
+        src="/10982432.png"
+        alt="Original KRIVINADIM Wire Cap Wrench handle diameter measurement photograph"
+      >
+
+      <p class="photo-caption">
+        Reference photograph showing head and handle dimensions from side view.
+      </p>
+
+    </section>
+
+    
+    <!-- ORIGINAL HEAD MEASUREMENT PHOTO -->
+
+    <section class="photo-panel">
+
+      <h3>Top View</h3>
+
+      <img
+        src="/2948341.png"
+        alt="Original KRIVINADIM Wire Cap Wrench head measurement photograph"
+      >
+
+      <p class="photo-caption">
+        Reference photograph showing head and handle dimensions from top view.
+      </p>
+
+    </section>
+
+    <footer>
+
+    
+
+      <div>
+        Official KRIVINADIM Product Information
+      </div>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>
