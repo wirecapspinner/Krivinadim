@@ -593,6 +593,32 @@
             }
         }
 
+        @media (max-width: 768px) {
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    .hero-text {
+        display: contents;
+    }
+
+    .hero-label {
+        order: -3;
+    }
+
+    .hero-text h1 {
+        order: -2;
+    }
+
+    .product-image {
+        order: -1;
+        margin: 20px auto;
+    }
+}
+
     </style>
 </head>
 
